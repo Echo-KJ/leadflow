@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LeadFlow — Lead Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div>
+        <h1>LeadFlow<span>.</span></h1>
+        <p>Manage your business opportunities.</p>
+      </div>
+      <span class="tag">MY WORKSPACE</span>
+    </header>
+
+    <section class="stats">
+      <article class="stat">
+        <p>Total Leads</p>
+        <h2 id="total">0</h2>
+      </article>
+      <article class="stat">
+        <p>Interested</p>
+        <h2 id="interested">0</h2>
+      </article>
+      <article class="stat">
+        <p>Follow-ups</p>
+        <h2 id="followups">0</h2>
+      </article>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <div>
+          <h2>Your Leads</h2>
+          <p>Keep track of every opportunity.</p>
+        </div>
+      </div>
+
+      <form id="leadForm">
+        <input id="business" placeholder="Business name" required>
+        <input id="phone" placeholder="Phone number" required>
+        <select id="status">
+          <option value="New">New</option>
+          <option value="Contacted">Contacted</option>
+          <option value="Interested">Interested</option>
+          <option value="Rejected">Rejected</option>
+        </select>
+        <button type="submit">+ Add Lead</button>
+      </form>
+
+      <div id="leadList"></div>
+    </section>
+    <footer>LeadFlow · Built with HTML, CSS & JavaScript</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
